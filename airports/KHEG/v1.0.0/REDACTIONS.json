@@ -1,0 +1,199 @@
+{
+ "rule": "a value is removed when it shares >= 8 consecutive words with the text of a JAA document (evidence: JAA_CONTENT_REVIEW.json in the producer's return); names, numbers, short factual phrases and citations stay",
+ "source_of_removed_text": {
+  "id": "JAA_MP_2007",
+  "url": "https://flyjacksonville.com/PDFs/HegMP/HEG-Chapter%202-Inventory(05-12-08).pdf"
+ },
+ "removed": [
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/runway_relation/jaa_2007",
+   "removed_text_sha256": "94b823a7673aa95635e2d67bfec6367ff2cba3d1cab8002dbb078cb2d6a6612a",
+   "words": 21,
+   "identical_run_with_jaa_text_words": 13,
+   "replaced_by": "/runway_relation/jaa_2007_facts",
+   "facts_own_words": "operator (JAA 2007): pavements not physically intersecting; operated as intersecting runways (small separation, overlapping safety areas)",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/taxiways/TWY_A/jaa_2007_text",
+   "removed_text_sha256": "6afa776f7f34acebece330ab3856631f15dbd0097bd14e07b3fd1a550abc3140",
+   "words": 30,
+   "identical_run_with_jaa_text_words": 24,
+   "replaced_by": "/taxiways/TWY_A/jaa_2007_text_facts",
+   "facts_own_words": "operator (JAA 2007): parallel to RWY 7-25; serves the north-side GA area; 50 ft wide; 500 ft centreline separation",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/taxiways/TWY_B/jaa_2007_text",
+   "removed_text_sha256": "57a480ac295e233ce39471c58ace5cdd48ebf34baeba78de761d7b5a7d2bbb37",
+   "words": 35,
+   "identical_run_with_jaa_text_words": 24,
+   "replaced_by": "/taxiways/TWY_B/jaa_2007_text_facts",
+   "facts_own_words": "operator (JAA 2007): stub; about 500 ft long; about 1,800 ft from the RWY 25 threshold; links to the north GA area",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/taxiways/TWY_C/jaa_2007_text",
+   "removed_text_sha256": "7fcfd5f79f2fed9794ffa571589b6e72891c6bcf97d337b179a09fd0719b9337",
+   "words": 27,
+   "identical_run_with_jaa_text_words": 29,
+   "replaced_by": "/taxiways/TWY_C/jaa_2007_text_facts",
+   "facts_own_words": "operator (JAA 2007): links the east end of RWY 7-25 with RWY 11-29, TWY D and the closed pavements to the south",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/taxiways/TWY_D/jaa_2007_text",
+   "removed_text_sha256": "50d51e2434ed17e579c5c62a1d99e3a46a71baf06a5590a20a742ed1ac09d087",
+   "words": 11,
+   "identical_run_with_jaa_text_words": 13,
+   "replaced_by": "/taxiways/TWY_D/jaa_2007_text_facts",
+   "facts_own_words": "operator (JAA 2007): full-length parallel to RWY 11-29",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/taxiways/TWY_E/jaa_2007_text",
+   "removed_text_sha256": "cf8c3228275bdce6e34578fbdc403731d915f472f7bc8f9aa3a251f5edae761a",
+   "words": 12,
+   "identical_run_with_jaa_text_words": 13,
+   "replaced_by": "/taxiways/TWY_E/jaa_2007_text_facts",
+   "facts_own_words": "operator (JAA 2007): links RWY 7-25 with the south-west closed runway",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/runup_pads/RUNUP_RWY07/jaa_2007",
+   "removed_text_sha256": "a9b5bd6cfb9c8000e1b5e901b15c5030bbaa19523f456204ee3c3dc8afd5f19a",
+   "words": 15,
+   "identical_run_with_jaa_text_words": 12,
+   "replaced_by": "/runup_pads/RUNUP_RWY07/jaa_2007_facts",
+   "facts_own_words": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/runup_pads/RUNUP_RWY25/jaa_2007",
+   "removed_text_sha256": "a9b5bd6cfb9c8000e1b5e901b15c5030bbaa19523f456204ee3c3dc8afd5f19a",
+   "words": 15,
+   "identical_run_with_jaa_text_words": 12,
+   "replaced_by": "/runup_pads/RUNUP_RWY25/jaa_2007_facts",
+   "facts_own_words": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_MEASUREMENTS_PUBLIC.json",
+   "path": "/runup_pads/RUNUP_RWY29/jaa_2007",
+   "removed_text_sha256": "a9b5bd6cfb9c8000e1b5e901b15c5030bbaa19523f456204ee3c3dc8afd5f19a",
+   "words": 15,
+   "identical_run_with_jaa_text_words": 12,
+   "replaced_by": "/runup_pads/RUNUP_RWY29/jaa_2007_facts",
+   "facts_own_words": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json (sha256 923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/runway_relation/jaa_2007",
+   "removed_text_sha256": "94b823a7673aa95635e2d67bfec6367ff2cba3d1cab8002dbb078cb2d6a6612a",
+   "words": 21,
+   "identical_run_with_jaa_text_words": 13,
+   "replaced_by": "/runway_relation/jaa_2007_facts",
+   "facts_own_words": "operator (JAA 2007): pavements not physically intersecting; operated as intersecting runways (small separation, overlapping safety areas)",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/taxiways[0]/operator_description",
+   "removed_text_sha256": "6afa776f7f34acebece330ab3856631f15dbd0097bd14e07b3fd1a550abc3140",
+   "words": 30,
+   "identical_run_with_jaa_text_words": 24,
+   "replaced_by": "/taxiways[0]/operator_description_facts",
+   "facts_own_words": "operator (JAA 2007): parallel to RWY 7-25; serves the north-side GA area; 50 ft wide; 500 ft centreline separation",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/taxiways[1]/operator_description",
+   "removed_text_sha256": "57a480ac295e233ce39471c58ace5cdd48ebf34baeba78de761d7b5a7d2bbb37",
+   "words": 35,
+   "identical_run_with_jaa_text_words": 24,
+   "replaced_by": "/taxiways[1]/operator_description_facts",
+   "facts_own_words": "operator (JAA 2007): stub; about 500 ft long; about 1,800 ft from the RWY 25 threshold; links to the north GA area",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/taxiways[2]/operator_description",
+   "removed_text_sha256": "7fcfd5f79f2fed9794ffa571589b6e72891c6bcf97d337b179a09fd0719b9337",
+   "words": 27,
+   "identical_run_with_jaa_text_words": 29,
+   "replaced_by": "/taxiways[2]/operator_description_facts",
+   "facts_own_words": "operator (JAA 2007): links the east end of RWY 7-25 with RWY 11-29, TWY D and the closed pavements to the south",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/taxiways[3]/operator_description",
+   "removed_text_sha256": "50d51e2434ed17e579c5c62a1d99e3a46a71baf06a5590a20a742ed1ac09d087",
+   "words": 11,
+   "identical_run_with_jaa_text_words": 13,
+   "replaced_by": "/taxiways[3]/operator_description_facts",
+   "facts_own_words": "operator (JAA 2007): full-length parallel to RWY 11-29",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/taxiways[4]/operator_description",
+   "removed_text_sha256": "cf8c3228275bdce6e34578fbdc403731d915f472f7bc8f9aa3a251f5edae761a",
+   "words": 12,
+   "identical_run_with_jaa_text_words": 13,
+   "replaced_by": "/taxiways[4]/operator_description_facts",
+   "facts_own_words": "operator (JAA 2007): links RWY 7-25 with the south-west closed runway",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/runup/RUNUP_RWY07/jaa_2007",
+   "removed_text_sha256": "a9b5bd6cfb9c8000e1b5e901b15c5030bbaa19523f456204ee3c3dc8afd5f19a",
+   "words": 15,
+   "identical_run_with_jaa_text_words": 12,
+   "replaced_by": "/runup/RUNUP_RWY07/jaa_2007_facts",
+   "facts_own_words": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/runup/RUNUP_RWY25/jaa_2007",
+   "removed_text_sha256": "a9b5bd6cfb9c8000e1b5e901b15c5030bbaa19523f456204ee3c3dc8afd5f19a",
+   "words": 15,
+   "identical_run_with_jaa_text_words": 12,
+   "replaced_by": "/runup/RUNUP_RWY25/jaa_2007_facts",
+   "facts_own_words": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "data/KHEG_AIRPORT_DATA_PUBLIC.json",
+   "path": "/runup/RUNUP_RWY29/jaa_2007",
+   "removed_text_sha256": "a9b5bd6cfb9c8000e1b5e901b15c5030bbaa19523f456204ee3c3dc8afd5f19a",
+   "words": 15,
+   "identical_run_with_jaa_text_words": 12,
+   "replaced_by": "/runup/RUNUP_RWY29/jaa_2007_facts",
+   "facts_own_words": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11",
+   "derived_from": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json (sha256 a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b)"
+  },
+  {
+   "file": "docs/KHEG_MAP_VERIFICATION_PUBLIC.md",
+   "path": "line 19",
+   "removed_text_sha256": "2018a90a999c8c4a53c3aefc2fdd89d444397a6641f4e711a994be2161fe3f99",
+   "words": 49,
+   "identical_run_with_jaa_text_words": 13,
+   "replaced_by": "the quoted part of the line",
+   "facts_own_words": "JAA 2007 요지: 물리적으로 교차하지 않지만 간격이 좁고 안전구역이 겹쳐 운영상 교차 활주로로 취급 [원문 인용 삭제, REDACTIONS.json]",
+   "derived_from": "airport-assets/KHEG/validation/KHEG_MAP_VERIFICATION.md (sha256 dc6020e2af5d7f8c5f7e2163059b0024e82973f64006834c7a105970d7ec7d3e)"
+  }
+ ]
+}

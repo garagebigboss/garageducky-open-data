@@ -1,0 +1,490 @@
+{
+ "runway_relation": {
+  "physically_intersect": false,
+  "centrelines_intersect": false,
+  "extended_centreline_intersection_local_m": [
+   -289.4,
+   113.4
+  ],
+  "extended_centreline_intersection_ll": [
+   -81.80895376,
+   30.27880883
+  ],
+  "extended_intersection_param_on_07_25": 0.5203,
+  "extended_intersection_param_on_11_29": -0.143,
+  "distance_rwy11_end_west_of_intersection_m": 152.5,
+  "angle_between_runways_deg": 45.02,
+  "rwy11_end_perpendicular_distance_to_rwy07_25_centreline_m": 107.9,
+  "gap_between_runway_pavements_m": 81.8,
+  "jaa_2007": null,
+  "jaa_2007_facts": "operator (JAA 2007): pavements not physically intersecting; operated as intersecting runways (small separation, overlapping safety areas)"
+ },
+ "runways": {
+  "07/25": {
+   "runway_id": "07/25",
+   "published_length_ft": 4001,
+   "published_width_ft": 100,
+   "surface": "ASPH",
+   "condition": "FAIR",
+   "lighting": "MED",
+   "length_from_nasr_end_coordinates_ft": 4000.4,
+   "length_deviation_ft": -0.6,
+   "true_bearing_geodesic_deg": {
+    "07": 64.66,
+    "25": 244.67
+   },
+   "true_bearing_local_grid_deg": 64.66,
+   "nasr_true_alignment_deg": {
+    "07": 65,
+    "25": 245
+   },
+   "magnetic_heading_from_true_and_nasr_var_6W": {
+    "07": 70.7,
+    "25": 250.7
+   },
+   "published_approach_course_rwy25_deg_mag": 251,
+   "ends": {
+    "07": {
+     "lat": 30.27635975,
+     "lon": -81.81491272,
+     "local_m": [
+      -862.8,
+      -158.06
+     ],
+     "elev_ft": 73.4,
+     "marking": "BSC",
+     "right_traffic": "N",
+     "position_source": "3RD PARTY SURVEY",
+     "position_date": "2022/07/07",
+     "vgsi": "P2L",
+     "displaced_threshold_ft": null
+    },
+    "25": {
+     "lat": 30.28106683,
+     "lon": -81.80345886,
+     "local_m": [
+      239.25,
+      363.72
+     ],
+     "elev_ft": 79.9,
+     "marking": "NPI",
+     "right_traffic": "N",
+     "position_source": "3RD PARTY SURVEY",
+     "position_date": "2022/07/07",
+     "vgsi": "P2L",
+     "displaced_threshold_ft": null
+    }
+   },
+   "naip_measurement": {
+    "samples": 48,
+    "centre_offset_mean_m": 0.4,
+    "centre_offset_abs_median_m": 0.65,
+    "centre_offset_abs_p90_m": 1.25,
+    "width_median_m": 31.8,
+    "width_p10_m": 31.2,
+    "width_p90_m": 33.57,
+    "measured_centre_bearing_deg": 64.67,
+    "bearing_deviation_deg": 0.01,
+    "pavement_end_beyond_nasr_end_m": {
+     "07": 0.9,
+     "25": -0.0
+    }
+   }
+  },
+  "11/29": {
+   "runway_id": "11/29",
+   "published_length_ft": 3500,
+   "published_width_ft": 100,
+   "surface": "ASPH",
+   "condition": "GOOD",
+   "lighting": "MED",
+   "length_from_nasr_end_coordinates_ft": 3499.7,
+   "length_deviation_ft": -0.3,
+   "true_bearing_geodesic_deg": {
+    "11": 109.68,
+    "29": 289.68
+   },
+   "true_bearing_local_grid_deg": 109.68,
+   "nasr_true_alignment_deg": {
+    "11": 110,
+    "29": 290
+   },
+   "magnetic_heading_from_true_and_nasr_var_6W": {
+    "11": 115.7,
+    "29": 295.7
+   },
+   "published_approach_course_rwy25_deg_mag": null,
+   "ends": {
+    "11": {
+     "lat": 30.27834566,
+     "lon": -81.80746141,
+     "local_m": [
+      -145.85,
+      62.06
+     ],
+     "elev_ft": 84.6,
+     "marking": "BSC",
+     "right_traffic": "N",
+     "position_source": "3RD PARTY SURVEY",
+     "position_date": "2011/08/15",
+     "vgsi": "P2L",
+     "displaced_threshold_ft": null
+    },
+    "29": {
+     "lat": 30.27510519,
+     "lon": -81.79702238,
+     "local_m": [
+      858.58,
+      -297.13
+     ],
+     "elev_ft": 82.7,
+     "marking": "BSC",
+     "right_traffic": "N",
+     "position_source": "3RD PARTY SURVEY",
+     "position_date": "2011/08/15",
+     "vgsi": "P2L",
+     "displaced_threshold_ft": null
+    }
+   },
+   "naip_measurement": {
+    "samples": 47,
+    "centre_offset_mean_m": 0.09,
+    "centre_offset_abs_median_m": 0.25,
+    "centre_offset_abs_p90_m": 0.5,
+    "width_median_m": 31.5,
+    "width_p10_m": 30.6,
+    "width_p90_m": 32.1,
+    "measured_centre_bearing_deg": 109.66,
+    "bearing_deviation_deg": -0.02,
+    "pavement_end_beyond_nasr_end_m": {
+     "11": 59.7,
+     "29": 0.6
+    }
+   }
+  }
+ },
+ "taxiway_A_west_end_correction": {
+  "osm_vs_imaged_centre_max_m": 7.5,
+  "method": "painted centreline digitised on NAIP 0.3 m (2023-01-27); OSM vertices 0-3 replaced"
+ },
+ "taxiways": {
+  "TWY_A": {
+   "osm_way": 232078658,
+   "identifier": "A",
+   "identifier_status": "VERIFIED",
+   "length_m": 1341.4,
+   "naip": {
+    "samples": 105,
+    "centre_offset_mean_m": -0.12,
+    "centre_offset_abs_median_m": 0.45,
+    "centre_offset_abs_p90_m": 1.2,
+    "width_median_m": 12.3,
+    "width_p10_m": 10.92,
+    "width_p90_m": 15.78
+   },
+   "geometry_status": "VERIFIED",
+   "jaa_2007_text": null,
+   "jaa_2007_text_facts": "operator (JAA 2007): parallel to RWY 7-25; serves the north-side GA area; 50 ft wide; 500 ft centreline separation"
+  },
+  "TWY_B": {
+   "osm_way": 232078656,
+   "identifier": "B",
+   "identifier_status": "VERIFIED",
+   "length_m": 176.2,
+   "naip": {
+    "samples": 11,
+    "centre_offset_mean_m": 0.12,
+    "centre_offset_abs_median_m": 0.45,
+    "centre_offset_abs_p90_m": 0.75,
+    "width_median_m": 11.4,
+    "width_p10_m": 9.6,
+    "width_p90_m": 13.2
+   },
+   "geometry_status": "VERIFIED",
+   "jaa_2007_text": null,
+   "jaa_2007_text_facts": "operator (JAA 2007): stub; about 500 ft long; about 1,800 ft from the RWY 25 threshold; links to the north GA area"
+  },
+  "TWY_C": {
+   "osm_way": 232078659,
+   "identifier": "C",
+   "identifier_status": "VERIFIED",
+   "length_m": 596.5,
+   "naip": {
+    "samples": 44,
+    "centre_offset_mean_m": -0.05,
+    "centre_offset_abs_median_m": 0.6,
+    "centre_offset_abs_p90_m": 1.95,
+    "width_median_m": 12.0,
+    "width_p10_m": 11.1,
+    "width_p90_m": 14.73
+   },
+   "geometry_status": "VERIFIED",
+   "jaa_2007_text": null,
+   "jaa_2007_text_facts": "operator (JAA 2007): links the east end of RWY 7-25 with RWY 11-29, TWY D and the closed pavements to the south"
+  },
+  "TWY_D": {
+   "osm_way": 232078660,
+   "identifier": "D",
+   "identifier_status": "VERIFIED",
+   "length_m": 1097.0,
+   "naip": {
+    "samples": 99,
+    "centre_offset_mean_m": 0.69,
+    "centre_offset_abs_median_m": 0.75,
+    "centre_offset_abs_p90_m": 1.95,
+    "width_median_m": 12.0,
+    "width_p10_m": 11.4,
+    "width_p90_m": 13.2
+   },
+   "geometry_status": "VERIFIED",
+   "jaa_2007_text": null,
+   "jaa_2007_text_facts": "operator (JAA 2007): full-length parallel to RWY 11-29"
+  },
+  "TWY_E": {
+   "osm_way": 1560890462,
+   "identifier": "E",
+   "identifier_status": "VERIFIED",
+   "length_m": 399.2,
+   "naip": {
+    "samples": 29,
+    "centre_offset_mean_m": -0.41,
+    "centre_offset_abs_median_m": 0.3,
+    "centre_offset_abs_p90_m": 1.53,
+    "width_median_m": 9.9,
+    "width_p10_m": 7.44,
+    "width_p90_m": 14.22
+   },
+   "geometry_status": "VERIFIED",
+   "jaa_2007_text": null,
+   "jaa_2007_text_facts": "operator (JAA 2007): links RWY 7-25 with the south-west closed runway"
+  },
+  "TWY_CONN_RAMP_B_NORTH": {
+   "osm_way": 232078656,
+   "identifier": null,
+   "identifier_status": "UNKNOWN",
+   "length_m": 23.6,
+   "naip": {
+    "samples": 0
+   },
+   "geometry_status": "HIGH_CONFIDENCE_INFERRED",
+   "jaa_2007_text": null
+  },
+  "TWY_CONN_SOUTH_OF_RWY_AT_B": {
+   "osm_way": 232078656,
+   "identifier": null,
+   "identifier_status": "UNKNOWN",
+   "length_m": 251.8,
+   "naip": {
+    "samples": 11,
+    "centre_offset_mean_m": 0.68,
+    "centre_offset_abs_median_m": 0.75,
+    "centre_offset_abs_p90_m": 1.65,
+    "width_median_m": 11.4,
+    "width_p10_m": 11.4,
+    "width_p90_m": 14.7
+   },
+   "geometry_status": "VERIFIED",
+   "jaa_2007_text": null
+  },
+  "TWY_CONN_RWY11": {
+   "osm_way": 232078657,
+   "identifier": null,
+   "identifier_status": "UNKNOWN",
+   "length_m": 62.4,
+   "naip": {
+    "samples": 0
+   },
+   "geometry_status": "HIGH_CONFIDENCE_INFERRED",
+   "jaa_2007_text": null
+  },
+  "TWY_CONN_WEST_RAMP": {
+   "osm_way": 1560890468,
+   "identifier": null,
+   "identifier_status": "UNKNOWN",
+   "length_m": 19.3,
+   "naip": {
+    "samples": 1,
+    "centre_offset_mean_m": -0.3,
+    "centre_offset_abs_median_m": 0.3,
+    "centre_offset_abs_p90_m": 0.3,
+    "width_median_m": 15.9,
+    "width_p10_m": 15.9,
+    "width_p90_m": 15.9
+   },
+   "geometry_status": "HIGH_CONFIDENCE_INFERRED",
+   "jaa_2007_text": null
+  },
+  "TWY_CONN_EAST_RAMP": {
+   "osm_way": 1560890467,
+   "identifier": null,
+   "identifier_status": "UNKNOWN",
+   "length_m": 27.6,
+   "naip": {
+    "samples": 1,
+    "centre_offset_mean_m": -0.75,
+    "centre_offset_abs_median_m": 0.75,
+    "centre_offset_abs_p90_m": 0.75,
+    "width_median_m": 18.0,
+    "width_p10_m": 18.0,
+    "width_p90_m": 18.0
+   },
+   "geometry_status": "HIGH_CONFIDENCE_INFERRED",
+   "jaa_2007_text": null
+  },
+  "TAXILANE_S": {
+   "osm_way": 1560890470,
+   "identifier": null,
+   "identifier_status": "UNKNOWN",
+   "length_m": 23.5,
+   "naip": {
+    "samples": 0
+   },
+   "geometry_status": "UNKNOWN",
+   "jaa_2007_text": null,
+   "note": "OSM stub at the apex of the closed runways; NAIP 2023 shows degraded pavement and no paved link to Taxiways C/D/E; not drawn"
+  }
+ },
+ "taxiway_B_check": {
+  "distance_from_rwy25_threshold_ft": 1620,
+  "jaa_2007": "approximately 1,800 ft (with existing fillets)",
+  "length_between_rwy_cl_and_twyA_cl_ft": 578,
+  "jaa_length": "approximately 500 ft"
+ },
+ "taxiway_A_separation": {
+  "median_distance_to_rwy07_25_cl_m": 160.8,
+  "jaa_2007_ft": 500,
+  "jaa_2007_m": 152.4
+ },
+ "aprons": {
+  "APRON_WEST_RAMP": {
+   "osm_way": 575051987,
+   "name": "West Ramp",
+   "name_source": "JAA MP 2007 Fig. 2-12 / text",
+   "area_m2": 24266,
+   "jaa_2007_area_sqyd": 14000,
+   "jaa_2007_area_m2": 11706,
+   "naip_pavement_fraction_inside": 0.975,
+   "naip_pavement_fraction_8m_ring_outside": 0.539
+  },
+  "APRON_EAST_RAMP": {
+   "osm_way": 575051986,
+   "name": "East Ramp",
+   "name_source": "JAA MP 2007 Fig. 2-12 / text",
+   "area_m2": 13761,
+   "jaa_2007_area_sqyd": 15000,
+   "jaa_2007_area_m2": 12542,
+   "naip_pavement_fraction_inside": 0.915,
+   "naip_pavement_fraction_8m_ring_outside": 0.572
+  }
+ },
+ "runup_pads": {
+  "RUNUP_RWY07": {
+   "osm_way": 1560890465,
+   "osm_name": "Run-Up Area",
+   "area_m2": 1026,
+   "naip_pavement_fraction_inside": 0.978,
+   "osm_outline_gap_to_taxiway_m": 2.73,
+   "gap_closed_area_m2": 142.5,
+   "naip_pavement_fraction_in_closed_gap": 1.0,
+   "touches_taxiway_after_fix": true,
+   "jaa_2007": null,
+   "status": "HIGH_CONFIDENCE_INFERRED",
+   "reason": "paved pad beside Taxiway A/D visible in NAIP 2023 and tagged 'Run-Up Area' in OSM; JAA 2007 states a dedicated run-up area exists for this runway; no FAA chart labels it, so the exact pad/function is not officially confirmed",
+   "jaa_2007_facts": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11"
+  },
+  "RUNUP_RWY25": {
+   "osm_way": 1560890464,
+   "osm_name": "Run-Up Area",
+   "area_m2": 934,
+   "naip_pavement_fraction_inside": 1.0,
+   "osm_outline_gap_to_taxiway_m": 1.05,
+   "gap_closed_area_m2": 55.5,
+   "naip_pavement_fraction_in_closed_gap": 1.0,
+   "touches_taxiway_after_fix": true,
+   "jaa_2007": null,
+   "status": "HIGH_CONFIDENCE_INFERRED",
+   "reason": "paved pad beside Taxiway A/D visible in NAIP 2023 and tagged 'Run-Up Area' in OSM; JAA 2007 states a dedicated run-up area exists for this runway; no FAA chart labels it, so the exact pad/function is not officially confirmed",
+   "jaa_2007_facts": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11"
+  },
+  "RUNUP_RWY29": {
+   "osm_way": 1560890463,
+   "osm_name": "Run-Up Area",
+   "area_m2": 1013,
+   "naip_pavement_fraction_inside": 0.975,
+   "osm_outline_gap_to_taxiway_m": 4.55,
+   "gap_closed_area_m2": 186.8,
+   "naip_pavement_fraction_in_closed_gap": 1.0,
+   "touches_taxiway_after_fix": true,
+   "jaa_2007": null,
+   "status": "HIGH_CONFIDENCE_INFERRED",
+   "reason": "paved pad beside Taxiway A/D visible in NAIP 2023 and tagged 'Run-Up Area' in OSM; JAA 2007 states a dedicated run-up area exists for this runway; no FAA chart labels it, so the exact pad/function is not officially confirmed",
+   "jaa_2007_facts": "operator (JAA 2007): dedicated run-up areas at RWY 7, 25 and 29; none at RWY 11"
+  }
+ },
+ "buildings_included": 18,
+ "holding_positions": {
+  "HOLD_RWY07_TWY_A_END": {
+   "local_m": [
+    -846.6,
+    -83.53
+   ],
+   "ll": [
+    -81.81474436,
+    30.27703201
+   ],
+   "taxiway": "A",
+   "runway": "07/25",
+   "distance_to_rwy07_25_centreline_m": 60.4,
+   "distance_ft": 198,
+   "marking_width_m": 12.3,
+   "to_runway_unit": [
+    0.4279,
+    -0.9038
+   ],
+   "marking_dir_unit": [
+    0.9809,
+    -0.1947
+   ],
+   "normal_to_runway_side_unit": [
+    -0.1947,
+    -0.9809
+   ],
+   "taxiway_heading_toward_runway_deg": 191.2,
+   "orientation_source": "marking orientation measured on NAIP 0.3 m",
+   "observed": "two solid yellow lines on the taxiway side, two dashed lines on the runway side (NAIP 0.3 m, 2023-01-27)",
+   "note": "connector from Taxiway A to the Runway 07 threshold"
+  },
+  "HOLD_RWY0725_TWY_B": {
+   "local_m": [
+    -208.65,
+    218.39
+   ],
+   "ll": [
+    -81.80811413,
+    30.27975587
+   ],
+   "taxiway": "B",
+   "runway": "07/25",
+   "distance_to_rwy07_25_centreline_m": 60.3,
+   "distance_ft": 198,
+   "marking_width_m": 11.4,
+   "to_runway_unit": [
+    0.4279,
+    -0.9038
+   ],
+   "marking_dir_unit": [
+    -0.9998,
+    -0.0204
+   ],
+   "normal_to_runway_side_unit": [
+    0.0204,
+    -0.9998
+   ],
+   "taxiway_heading_toward_runway_deg": 178.8,
+   "orientation_source": "perpendicular to the straight taxiway centreline (imaged marking is perpendicular)",
+   "observed": "two solid yellow lines on the taxiway side, two dashed lines on the runway side (NAIP 0.3 m, 2023-01-27)",
+   "note": "Taxiway B, north of Runway 07-25"
+  }
+ },
+ "_public_version_note": "Public version of KHEG_MEASUREMENTS.json. Values listed in REDACTIONS.json (sentences quoted from the operator's 2007 master plan) were set to null; the facts they state are given in our own words in a '<key>_facts' field next to each. Every other value is unchanged."
+}

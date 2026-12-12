@@ -1,0 +1,683 @@
+{
+ "note": "every file considered for the KHEG derivative database",
+ "files": [
+  {
+   "path": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json",
+   "bytes": 17957,
+   "sha256": "a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b",
+   "decision": "INCLUDED_AS_PUBLIC_VERSION",
+   "category": "PUBLIC_VERSION",
+   "reason": "replaced by data/KHEG_AIRPORT_DATA_PUBLIC.json (JAA wording -> facts)"
+  },
+  {
+   "path": "airport-assets/KHEG/data/KHEG_SOURCE_REGISTER.json",
+   "bytes": 12355,
+   "sha256": "bf05f86616bf48932ee9b0e34d20f8786cb72b7f2b27aff4a87caddd601f76bb",
+   "decision": "INCLUDED",
+   "as": "data/KHEG_SOURCE_REGISTER.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/data/KHEG_V6_SCENARIO_ROUTES.json",
+   "bytes": 41789,
+   "sha256": "2fb8580187ce34e999228f6e890dae9685b1e1d366c3233cd979ebf2667b2f18",
+   "decision": "INCLUDED",
+   "as": "data/KHEG_V6_SCENARIO_ROUTES.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/geometry/KHEG_BASE_MAP.svg",
+   "bytes": 28284,
+   "sha256": "964d4cb2415d38d43b7ce6af980678e8e245115d922f8cb0732d8dfc5104da22",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work (rendered map); all of its data is in geometry/KHEG_GEOMETRY.geojson"
+  },
+  {
+   "path": "airport-assets/KHEG/geometry/KHEG_GEOMETRY.geojson",
+   "bytes": 96089,
+   "sha256": "ef006d9722aba1d8419a35ea19fa2467703415d38bab1a42af8a2702534cafef",
+   "decision": "INCLUDED",
+   "as": "geometry/KHEG_GEOMETRY.geojson",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/geometry/KHEG_GEOMETRY_LOCAL_M.json",
+   "bytes": 74531,
+   "sha256": "b43ad1653cbfdac5ff4e5e722b6067a51740df3f913e9d04d48d74bd6a1e2620",
+   "decision": "INCLUDED",
+   "as": "geometry/KHEG_GEOMETRY_LOCAL_M.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/previews/KHEG_A_SOURCE_REFERENCE.png",
+   "bytes": 3813266,
+   "sha256": "433d91bd6d5f41e19b19980cbd4638b489f13d5e0143bdd819d53bcc52726e23",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work / review image (map renderings and source overlays)"
+  },
+  {
+   "path": "airport-assets/KHEG/previews/KHEG_B_RECONSTRUCTED_MAP.png",
+   "bytes": 344319,
+   "sha256": "6e77d21e762366950e5442b5dd55126f377dbc827d21ac5c27c1ee8c5983760c",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work / review image (map renderings and source overlays)"
+  },
+  {
+   "path": "airport-assets/KHEG/previews/KHEG_FACILITY_IDENTIFICATION.png",
+   "bytes": 462670,
+   "sha256": "b4d2cb51fd48ebc9616a89721bd72fdee5c2b91c3c0f30e5614fe3b5b4570b4b",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work / review image (map renderings and source overlays)"
+  },
+  {
+   "path": "airport-assets/KHEG/previews/KHEG_SCENARIO_ROUTE.png",
+   "bytes": 433843,
+   "sha256": "8f726e2359a71ebadba2abbd3a1830478597fdbaaf6df4caecf1580e9adbe32f",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work / review image (map renderings and source overlays)"
+  },
+  {
+   "path": "airport-assets/KHEG/previews/KHEG_SOURCE_ALIGNMENT.png",
+   "bytes": 4857873,
+   "sha256": "a7bc40dc626e680d3dd3207327e9df717534c822a9742694082587380860655e",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work / review image (map renderings and source overlays)"
+  },
+  {
+   "path": "airport-assets/KHEG/previews/KHEG_V5_V6_MAP_COMPARISON.png",
+   "bytes": 1680778,
+   "sha256": "7fca6c83d2dc070a8666cbc98a248b0255e6de0dde6467aa43ade5dd80dbbd6a",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work / review image (map renderings and source overlays)"
+  },
+  {
+   "path": "airport-assets/KHEG/previews/KHEG_V6_EN_preview.jpg",
+   "bytes": 447584,
+   "sha256": "f3692db49d2bbe0aeece5d3920b53550b0e01b935f5e86812cf7bfec71f963e4",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work / review image (map renderings and source overlays)"
+  },
+  {
+   "path": "airport-assets/KHEG/previews/KHEG_V6_KO_preview.jpg",
+   "bytes": 413466,
+   "sha256": "efa672d961f9b0c5e2a722968c6f83cb675486b7d56cac3d412c05100ecc2335",
+   "decision": "EXCLUDED",
+   "category": "PRODUCED_WORK",
+   "reason": "Produced Work / review image (map renderings and source overlays)"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/FAA_CS_SE_se_122_29OCT2026.pdf",
+   "bytes": 81078,
+   "sha256": "b2fed868c15cc78e1128e7ec3e1af6e30e39a405c312c735ee46213214aca948",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA chart PDF (public domain) used as a reference; not part of the database; available from FAA"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/FAA_DTPP_2612_00207R25_RNAV_GPS_RWY25.pdf",
+   "bytes": 321624,
+   "sha256": "5e7c76ab05786156016fc050609dc90fc8b4206d0d8683414053844c8b9c60aa",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA chart PDF (public domain) used as a reference; not part of the database; available from FAA"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/FAA_registry/FAA_REGISTRY_N4946T_aircraft_fields.json",
+   "bytes": 624,
+   "sha256": "9bd39b3a176bbc929855b589efe4b3693d280fe6821d4eb5f6a293b028e004f0",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "aircraft registration fields (scenario aircraft), not map data and not derived from OSM"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/JAA/JAA_HEG_MP2008_Ch2_Inventory.pdf",
+   "bytes": 22814179,
+   "sha256": "3b9a0a2763fb39171d6818f0c22000ecc59bf6d31ba8e3a4cd0d2f8936c7463c",
+   "decision": "EXCLUDED",
+   "category": "NEVER",
+   "reason": "JAA document: redistribution terms not stated (site footer 'All Rights Reserved', no reuse terms found)"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/JAA/JAA_HEG_MP2008_Ch6_ALP.pdf",
+   "bytes": 55107,
+   "sha256": "a388fb85f840da8f8aba8cea97cf5df7b78413deab6c3026f753d9a456438530",
+   "decision": "EXCLUDED",
+   "category": "NEVER",
+   "reason": "JAA document: redistribution terms not stated (site footer 'All Rights Reserved', no reuse terms found)"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/JAA/JAA_HEG_MasterPlan2012_Narrative.htm",
+   "bytes": 11818068,
+   "sha256": "0be418c05f9b868e63ee26fabdf40b17c02876f2f328c78d052d32a123ef07bd",
+   "decision": "EXCLUDED",
+   "category": "NEVER",
+   "reason": "JAA document: redistribution terms not stated (site footer 'All Rights Reserved', no reuse terms found)"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/NASR_2026-11-26_HEG_extract.json",
+   "bytes": 12099,
+   "sha256": "d80cf0e847b8a78cd27c2fae398527aaafdc9c5f78bae66306721fda8e8f05b8",
+   "decision": "INCLUDED",
+   "as": "sources/NASR_2026-11-26_HEG_extract.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/OSM_overpass_KHEG_20261208.json",
+   "bytes": 136888,
+   "sha256": "9e1ab1f71407834ad404d1c7b00787471ea9a36c83880f225a383f3f79dfc721",
+   "decision": "INCLUDED",
+   "as": "sources/OSM_overpass_KHEG_20261208.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_overview_0p6m.jpg",
+   "bytes": 3788266,
+   "sha256": "f5a3b66f2dc666a6b458753e6ecd1b1573c2ee831a624f313a4de1588b612c19",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "NAIP image crop (public domain) used to measure and digitise; not part of the database; the request URL and bbox are in sources/naip/*.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_overview_0p6m.json",
+   "bytes": 404,
+   "sha256": "8da6dcc7632fb355aaa864f8f54d0d8ae09582cfd22d8a635fb3d0055caa402c",
+   "decision": "INCLUDED",
+   "as": "sources/naip/USGS_NAIP_2023-01-27_KHEG_overview_0p6m.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_rwy07_end_0p3m.json",
+   "bytes": 376,
+   "sha256": "9c5b77fb4cce087238c0c564cdef24d0f839cb562cc24ccab6d0c3773562760e",
+   "decision": "INCLUDED",
+   "as": "sources/naip/USGS_NAIP_2023-01-27_KHEG_rwy07_end_0p3m.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_rwy07_end_0p3m.png",
+   "bytes": 1151532,
+   "sha256": "d3a8efe95a8aa35f1aff3560ab35a4493c4ceb493dc2e4d52d8418d1f5e2f28c",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "NAIP image crop (public domain) used to measure and digitise; not part of the database; the request URL and bbox are in sources/naip/*.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_rwy25_end_0p3m.json",
+   "bytes": 374,
+   "sha256": "3bdb65d06609d6019de56fb45510d5b339a5367bbf3b8a4763a6af78f4a3ff97",
+   "decision": "INCLUDED",
+   "as": "sources/naip/USGS_NAIP_2023-01-27_KHEG_rwy25_end_0p3m.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_rwy25_end_0p3m.png",
+   "bytes": 878239,
+   "sha256": "46c605bb5e53bbdd1e01083d51a17f8635e42059bb727cb9f96fdbb4698032d8",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "NAIP image crop (public domain) used to measure and digitise; not part of the database; the request URL and bbox are in sources/naip/*.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_twyB_junction_0p3m.json",
+   "bytes": 376,
+   "sha256": "364518abf03e72bf6727874a0153eb809c8c3f3d423cba75cd1755fcbaa0c0ab",
+   "decision": "INCLUDED",
+   "as": "sources/naip/USGS_NAIP_2023-01-27_KHEG_twyB_junction_0p3m.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_twyB_junction_0p3m.png",
+   "bytes": 781968,
+   "sha256": "cdf23df46b48838744039985f2202e71f2db5e56d9f4524e384375ba278c769c",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "NAIP image crop (public domain) used to measure and digitise; not part of the database; the request URL and bbox are in sources/naip/*.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_west_ramp_0p3m.json",
+   "bytes": 374,
+   "sha256": "37f2d1352c5ff91a00a9afc1e1f76975cb9d450fb35b4fa24b8c652448265dd8",
+   "decision": "INCLUDED",
+   "as": "sources/naip/USGS_NAIP_2023-01-27_KHEG_west_ramp_0p3m.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/USGS_NAIP_2023-01-27_KHEG_west_ramp_0p3m.png",
+   "bytes": 1127798,
+   "sha256": "56c2b5865dc197415ae043f788e31fa5c45bea590a421b98c71227cb3a9f5cd1",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "NAIP image crop (public domain) used to measure and digitise; not part of the database; the request URL and bbox are in sources/naip/*.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_dcs_index.html",
+   "bytes": 115539,
+   "sha256": "5e6483cf97fa594f44b632e6f0a30122efd89fe3dd678e31aebc8b255ab43645",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA web page capture used to locate files; not data"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_dcs_results_HEG.html",
+   "bytes": 108841,
+   "sha256": "669f28eb30d4de3c3b5e21acda1d845e64a02e71e61706e8daf2a73effce67e3",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA web page capture used to locate files; not data"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_dcs_search.html",
+   "bytes": 116699,
+   "sha256": "de7f387fca78f1bf3ac8553e92d12a1e302a964c4b05c1e9ed7812f05ceadd15",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA web page capture used to locate files; not data"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_dtpp_index.html",
+   "bytes": 116956,
+   "sha256": "8c3c02ebfcac850410e92da0f36b7a6f66478624aa1ec01a1a96fd3b2247f3e3",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA web page capture used to locate files; not data"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_dtpp_results_HEG.html",
+   "bytes": 110022,
+   "sha256": "426de9a79319f5bdd3bdecd5f6da7a4fd9a62c81576af9f2fdf7bdb7abd4be58",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA web page capture used to locate files; not data"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_naip_query.json",
+   "bytes": 6086,
+   "sha256": "24860b903f54ab0b3e1f9ebbb62d86c32862a4d6973e15c4a3c6086265f50dcc",
+   "decision": "INCLUDED",
+   "as": "sources/naip/_naip_query.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_naip_service.json",
+   "bytes": 8580,
+   "sha256": "b366ed805aa7d4fadee33def15c3e952a763134c4c9c2d07f4ad1bfabd033172",
+   "decision": "INCLUDED",
+   "as": "sources/naip/_naip_service.json",
+   "reason": "byte-identical copy"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_nasr/26_Nov_2026_APT_CSV.zip",
+   "bytes": 8513519,
+   "sha256": "eef99c93e896073f2f8634232346de44ff833cc0a5113ca89cae15daab5a854b",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "national NASR files (all U.S. airports); the KHEG rows used are in sources/NASR_2026-11-26_HEG_extract.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_nasr/APT_ATT.csv",
+   "bytes": 1383466,
+   "sha256": "0cd4acacce726280cf0d572a9b2766fb1a62423b00d81cc153ef3b6933e6f169",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "national NASR files (all U.S. airports); the KHEG rows used are in sources/NASR_2026-11-26_HEG_extract.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_nasr/APT_BASE.csv",
+   "bytes": 9850392,
+   "sha256": "9032a59420a06a0299ce4b28c85a649848b5f8a67d7f1657f2b151488328bdb5",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "national NASR files (all U.S. airports); the KHEG rows used are in sources/NASR_2026-11-26_HEG_extract.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_nasr/APT_RMK.csv",
+   "bytes": 13870746,
+   "sha256": "98f3dbaf7cda72d02281af86c5790e8a6ae32a6e7a2d230197bf972d8dba9cdc",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "national NASR files (all U.S. airports); the KHEG rows used are in sources/NASR_2026-11-26_HEG_extract.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_nasr/APT_RWY.csv",
+   "bytes": 3098601,
+   "sha256": "30890f8fcfad5002331fea61e4d0b406d4f99ce2794d1a735ffa22f85f7fd4d8",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "national NASR files (all U.S. airports); the KHEG rows used are in sources/NASR_2026-11-26_HEG_extract.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_nasr/APT_RWY_END.csv",
+   "bytes": 11579617,
+   "sha256": "4a981ea9782856808633221b924c7b8cd8d4652c6a6d462886cf897b801f64af",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "national NASR files (all U.S. airports); the KHEG rows used are in sources/NASR_2026-11-26_HEG_extract.json"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_nasr_cycle.html",
+   "bytes": 116767,
+   "sha256": "01d66088994b7effad53860f80a838b2ed124aa1bb32ba440a5a537b0905ff3b",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA web page capture used to locate files; not data"
+  },
+  {
+   "path": "airport-assets/KHEG/sources/_nasr_index.html",
+   "bytes": 108339,
+   "sha256": "3b879998eec777d255912823b5176863cbfd09b79e8c1495e074fe20ebcd31c0",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "FAA web page capture used to locate files; not data"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/KHEG_MAP_VERIFICATION.md",
+   "bytes": 6098,
+   "sha256": "dc6020e2af5d7f8c5f7e2163059b0024e82973f64006834c7a105970d7ec7d3e",
+   "decision": "INCLUDED_AS_PUBLIC_VERSION",
+   "category": "PUBLIC_VERSION",
+   "reason": "replaced by docs/KHEG_MAP_VERIFICATION_PUBLIC.md (one JAA quotation -> facts)"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json",
+   "bytes": 13722,
+   "sha256": "923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a",
+   "decision": "INCLUDED_AS_PUBLIC_VERSION",
+   "category": "PUBLIC_VERSION",
+   "reason": "replaced by data/KHEG_MEASUREMENTS_PUBLIC.json (JAA wording -> facts)"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/_cs_page_render.png",
+   "bytes": 822972,
+   "sha256": "49d704233a01b70c08ed48f8fdffd56b3074b8dbd7f3230fd038b22175793810",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "rendering of an FAA chart page used for visual checks; not part of the database"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/_cs_sketch_zoom.png",
+   "bytes": 509583,
+   "sha256": "e728f4e88308398a4671269a9ed89112d34fef9f940d8db135e0c0c1ffc15769",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "rendering of an FAA chart page used for visual checks; not part of the database"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/_iap25_lowerleft.png",
+   "bytes": 181737,
+   "sha256": "b87ce482e65d6b4ce476a9cb098cded7d9b0d649e275476a7e24354ca7ebc4b9",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "rendering of an FAA chart page used for visual checks; not part of the database"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/_iap25_lowerright.png",
+   "bytes": 186899,
+   "sha256": "814c1aebf50bf61768d8b6dae6fedf50d3e8f77b8da6dd5ceed2bb621fb6d636",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "rendering of an FAA chart page used for visual checks; not part of the database"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/_iap25_render.png",
+   "bytes": 1011292,
+   "sha256": "72fc0c59554714176d04c6d43ac3d438e111cb8e099e2a7529ed7c8bb9817345",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "rendering of an FAA chart page used for visual checks; not part of the database"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/_jaa_ch2_p24.png",
+   "bytes": 8496104,
+   "sha256": "1c741a62564e5a3d8784b89e9823e48760738efd4aa7eb52b60ed23f0fc6255b",
+   "decision": "EXCLUDED",
+   "category": "NEVER",
+   "reason": "rendering of a JAA document page"
+  },
+  {
+   "path": "airport-assets/KHEG/validation/_jaa_ch2_p31.png",
+   "bytes": 1039977,
+   "sha256": "c9c92b17d7138b044d3d4e4f3fb7cc7e183cb03937a14678d32289b415d8aef5",
+   "decision": "EXCLUDED",
+   "category": "NEVER",
+   "reason": "rendering of a JAA document page"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/brand/T6_BRAND_VERIFICATION.json",
+   "bytes": 4870,
+   "sha256": "046752bc9b10256b0d2fed2180ce65c10aac1ffbb1c3a9153a3ab02c8a15a0a9",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "brand or QA record; not map data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/editing/KHEG_V6_Resolve_editing_assets/EDITING_ASSETS_REPORT.json",
+   "bytes": 30634,
+   "sha256": "8d9458c0965f6cbd4aa6eda3a13e61ace79b5e83fcc25ed5a312e6127e6996a1",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "editing asset report; not map data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/editing/KHEG_V6_Resolve_editing_assets/map_data/KHEG_AIRPORT_DATA.json",
+   "bytes": 17957,
+   "sha256": "a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/editing/KHEG_V6_Resolve_editing_assets/map_data/KHEG_GEOMETRY.geojson",
+   "bytes": 96089,
+   "sha256": "ef006d9722aba1d8419a35ea19fa2467703415d38bab1a42af8a2702534cafef",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/geometry/KHEG_GEOMETRY.geojson",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/editing/KHEG_V6_Resolve_editing_assets/map_data/KHEG_GEOMETRY_LOCAL_M.json",
+   "bytes": 74531,
+   "sha256": "b43ad1653cbfdac5ff4e5e722b6067a51740df3f913e9d04d48d74bd6a1e2620",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/geometry/KHEG_GEOMETRY_LOCAL_M.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/editing/KHEG_V6_Resolve_editing_assets/map_data/KHEG_V6_SCENARIO_ROUTES.json",
+   "bytes": 41789,
+   "sha256": "2fb8580187ce34e999228f6e890dae9685b1e1d366c3233cd979ebf2667b2f18",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/data/KHEG_V6_SCENARIO_ROUTES.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/editing/KHEG_V6_Resolve_editing_assets/timeline/KHEG_V6_TIMELINE.json",
+   "bytes": 23974,
+   "sha256": "16371c9af671fa11d9c41cc1acfb2303a8a7135ee30ee90a8d99946b4b8e0469",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "editing timeline; not map data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/input/V5_PAGES_DETECTED.json",
+   "bytes": 7659,
+   "sha256": "927f46c6fe0c4ca9c425c4246f4fcd3a2569f03393b23f74508c0865d51a7889",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "page detection of the V5 video; not map data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/input/V5_TIMELINE_RECOVERED.json",
+   "bytes": 25795,
+   "sha256": "9dbaac665fe8e70294b33311785fe01c9ac32c7000db92fefcb412b3f7d8c82d",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "audio/page timeline of the V5 video; not map data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/render/render_meta_EN.json",
+   "bytes": 794,
+   "sha256": "a5b7adcf94c509c398d4761aee09b6b3ff3139a08113477924403c0c1214e763",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "render settings of the video; not data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/render/render_meta_KO.json",
+   "bytes": 794,
+   "sha256": "c0ffcc09e6ba797f06f06da1c66955b860006aa3bf570a0cc3941d72eb6bf41b",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "render settings of the video; not data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/render/scene_log_EN.json",
+   "bytes": 1116718,
+   "sha256": "5fe753dfffd602214e447bcb6b4b16a8096d72ba66398118320de89f89fe10bb",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "render log of the Produced Work (as KO)"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/render/scene_log_KO.json",
+   "bytes": 1256037,
+   "sha256": "e8fa83b3a7197872fd76015f915fda1926c1075245087cdb36d84873b9bc47ae",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "render log of the Produced Work (per-frame camera and aircraft positions along the illustrative routes); routes are in data/KHEG_V6_SCENARIO_ROUTES.json"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/KHEG_AIRPORT_DATA.json",
+   "bytes": 17957,
+   "sha256": "a793f50616b2411340473f89ba751e6b4e27060c1e929b81e49cbbea6a6daf4b",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/data/KHEG_AIRPORT_DATA.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/KHEG_GEOMETRY.geojson",
+   "bytes": 96089,
+   "sha256": "ef006d9722aba1d8419a35ea19fa2467703415d38bab1a42af8a2702534cafef",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/geometry/KHEG_GEOMETRY.geojson",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/KHEG_GEOMETRY_LOCAL_M.json",
+   "bytes": 74531,
+   "sha256": "b43ad1653cbfdac5ff4e5e722b6067a51740df3f913e9d04d48d74bd6a1e2620",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/geometry/KHEG_GEOMETRY_LOCAL_M.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/KHEG_MEASUREMENTS.json",
+   "bytes": 13722,
+   "sha256": "923e3eb06dd93f4638ba03515e5ee90436afc31385d44376b1e206dfa2c6688a",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/validation/KHEG_MEASUREMENTS.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/KHEG_SOURCE_REGISTER.json",
+   "bytes": 12355,
+   "sha256": "bf05f86616bf48932ee9b0e34d20f8786cb72b7f2b27aff4a87caddd601f76bb",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/data/KHEG_SOURCE_REGISTER.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/KHEG_V6_SCENARIO_ROUTES.json",
+   "bytes": 41789,
+   "sha256": "2fb8580187ce34e999228f6e890dae9685b1e1d366c3233cd979ebf2667b2f18",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/data/KHEG_V6_SCENARIO_ROUTES.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/sources/FAA_registry/FAA_REGISTRY_N4946T_aircraft_fields.json",
+   "bytes": 624,
+   "sha256": "9bd39b3a176bbc929855b589efe4b3693d280fe6821d4eb5f6a293b028e004f0",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/sources/FAA_registry/FAA_REGISTRY_N4946T_aircraft_fields.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/sources/NASR_2026-11-26_HEG_extract.json",
+   "bytes": 12099,
+   "sha256": "d80cf0e847b8a78cd27c2fae398527aaafdc9c5f78bae66306721fda8e8f05b8",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/sources/NASR_2026-11-26_HEG_extract.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/sources/OSM_overpass_KHEG_20261208.json",
+   "bytes": 136888,
+   "sha256": "9e1ab1f71407834ad404d1c7b00787471ea9a36c83880f225a383f3f79dfc721",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/sources/OSM_overpass_KHEG_20261208.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/sources/_naip_query.json",
+   "bytes": 6086,
+   "sha256": "24860b903f54ab0b3e1f9ebbb62d86c32862a4d6973e15c4a3c6086265f50dcc",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/sources/_naip_query.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/airport-assets/sources/_naip_service.json",
+   "bytes": 8580,
+   "sha256": "b366ed805aa7d4fadee33def15c3e952a763134c4c9c2d07f4ad1bfabd033172",
+   "decision": "SAME_AS",
+   "same_as": "airport-assets/KHEG/sources/_naip_service.json",
+   "reason": "identical copy of a file listed above"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/return/KHEG_V6_PRODUCTION_RETURN/reports/T6_VALIDATION.json",
+   "bytes": 22261,
+   "sha256": "9957af1b69192a5ba49c2efbe8e4f0f8b52b58a41a5811143fa3048fcc68b56c",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "brand or QA record; not map data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/validation/RETURN_ZIP_CHECK.json",
+   "bytes": 358,
+   "sha256": "4307b2ebd0b34954db788948339baa90c47213bac1d54bf42b8977b04244f9e9",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "brand or QA record; not map data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/validation/REVIEW_LINK_CHECK.json",
+   "bytes": 32,
+   "sha256": "7e5ef3bcadc486f6a67f15e93c87a46c18dfd517345d9c02f48c8629b2ec6fc8",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "brand or QA record; not map data"
+  },
+  {
+   "path": "productions/KHEG_EP01_V6/validation/T6_VALIDATION.json",
+   "bytes": 22261,
+   "sha256": "9957af1b69192a5ba49c2efbe8e4f0f8b52b58a41a5811143fa3048fcc68b56c",
+   "decision": "EXCLUDED",
+   "category": "NOT_DATABASE",
+   "reason": "QA report of the V6 production; not data"
+  },
+  {
+   "path": "video-production/scripts/t6_*.py",
+   "decision": "EXCLUDED",
+   "category": "METHOD_CODE",
+   "reason": "programs that built and drew the database (ODbL 2.3 a: the licence does not cover programs). Not needed: the entire Derivative Database is offered (ODbL 4.6 a); route waypoints and label positions written in the code end up in data/KHEG_V6_SCENARIO_ROUTES.json or are cartographic placement only. Publishing the code is the owner's choice."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "bbox_utm17n_nad83": [
+  422130,
+  3349900,
+  422450,
+  3350200
+ ],
+ "epsg": 26917,
+ "pixel_m": 0.3,
+ "size": [
+  1067,
+  1000
+ ],
+ "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=422130%2C3349900%2C422450%2C3350200&bboxSR=26917&imageSR=26917&size=1067%2C1000&format=png&interpolation=RSP_NearestNeighbor&f=image"
+}

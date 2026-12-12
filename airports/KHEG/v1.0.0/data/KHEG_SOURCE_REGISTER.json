@@ -1,0 +1,296 @@
+{
+ "airport": "KHEG",
+ "generated": "2026-12-09T00:29:53-0500",
+ "priority": "FAA official (NASR > Chart Supplement/d-TPP) > operator (JAA) > imagery (NAIP) > OSM",
+ "sources": [
+  {
+   "source_id": "FAA_NASR_2026-11-26",
+   "publisher": "FAA Aeronautical Information Services (NASR 28-day subscription)",
+   "url": "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+   "publication_date": "2026-11-26",
+   "effective_date": "2026-11-26 (28-day cycle; next cycle 2026-12-24)",
+   "capture_date": "runway-end survey 2022-07-07 (07/25), 2011 (11/29) per NASR fields",
+   "retrieval": [
+    {
+     "local_file": "sources/_nasr/26_Nov_2026_APT_CSV.zip",
+     "bytes": 8513519,
+     "sha256": "eef99c93e896073f2f8634232346de44ff833cc0a5113ca89cae15daab5a854b",
+     "retrieval_date": "2026-12-08T23:34:17-0500"
+    }
+   ],
+   "license_or_terms": "U.S. Government work (FAA) - public domain",
+   "purpose": "primary geodetic reference: ARP, runway end coordinates, runway length/width/surface, traffic-pattern side, magnetic variation",
+   "elements_verified": [
+    "airport identifier HEG/KHEG and name",
+    "ARP 30.27778583, -81.80594555, elev 85.9 ft",
+    "RWY 07/25 4001x100 ASPH, ends surveyed 2022-07-07",
+    "RWY 11/29 3500x100 ASPH",
+    "true alignment 065/245 and 110/290",
+    "RIGHT_HAND_TRAFFIC_PAT_FLAG = N for all ends (standard left traffic)",
+    "RWY 07 marking BSC, RWY 25 NPI",
+    "MAG_VARN 6 W (epoch 2010)"
+   ],
+   "limitations": [
+    "no taxiway, apron, run-up or holding-position geometry",
+    "magnetic variation epoch 2010"
+   ],
+   "included_in_return_zip": true
+  },
+  {
+   "source_id": "FAA_CS_SE_2026-10-29",
+   "publisher": "FAA Chart Supplement Southeast",
+   "url": "https://aeronav.faa.gov/afd/29oct2026/se_122_29OCT2026.pdf",
+   "publication_date": "2026-10-29",
+   "effective_date": "2026-10-29 to 2026-12-24 (cycle 2611)",
+   "capture_date": null,
+   "retrieval": [
+    {
+     "local_file": "sources/FAA_CS_SE_se_122_29OCT2026.pdf",
+     "bytes": 81078,
+     "sha256": "b2fed868c15cc78e1128e7ec3e1af6e30e39a405c312c735ee46213214aca948",
+     "retrieval_date": "2026-12-08T23:33:06-0500"
+    }
+   ],
+   "license_or_terms": "U.S. Government work (FAA) - public domain",
+   "purpose": "official airport entry and airport sketch",
+   "elements_verified": [
+    "RWY 07-25 H4001X100, RWY 11-29 H3500X100",
+    "PAPI RWY 07 3.0 deg TCH 43, RWY 25 3.35 deg",
+    "AWOS-3 119.275, CTAF/UNICOM 123.0, JAX APP/DEP 127.775, GCO 121.725",
+    "remarks: attended hours; parachute jumping; ultralight and glider activity on and in vicinity",
+    "sketch: relative layout of both runways, ramp/buildings north of 07-25, closed runways (X) and Ultralight Area to the south"
+   ],
+   "limitations": [
+    "airport sketch is not to scale and names no taxiways",
+    "not used for position alignment (no georeference)"
+   ],
+   "included_in_return_zip": true
+  },
+  {
+   "source_id": "FAA_DTPP_2612_RNAV25",
+   "publisher": "FAA d-TPP",
+   "url": "https://aeronav.faa.gov/d-tpp/2612/00207r25.pdf",
+   "publication_date": "Amdt 1A 03SEP26",
+   "effective_date": "cycle 2612: 2026-11-26 to 2026-12-24",
+   "capture_date": null,
+   "retrieval": [
+    {
+     "local_file": "sources/FAA_DTPP_2612_00207R25_RNAV_GPS_RWY25.pdf",
+     "bytes": 321624,
+     "sha256": "5e7c76ab05786156016fc050609dc90fc8b4206d0d8683414053844c8b9c60aa",
+     "retrieval_date": "2026-12-08T23:33:32-0500"
+    }
+   ],
+   "license_or_terms": "U.S. Government work (FAA) - public domain",
+   "purpose": "cross-check of runway direction and airport sketch",
+   "elements_verified": [
+    "RWY 25 final approach course 251 deg magnetic (consistent with 244.7 true + 6 W)",
+    "airport sketch: 4001X100 and 3500X100, closed runways X"
+   ],
+   "limitations": [
+    "no RWY 07 instrument procedure exists; sketch not to scale"
+   ],
+   "included_in_return_zip": true
+  },
+  {
+   "source_id": "USDA_NAIP_2023-01-27",
+   "publisher": "USDA FSA Aerial Photography Field Office (NAIP), served by USGS The National Map ImageServer",
+   "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+   "publication_date": "NAIP Florida program year 2022",
+   "effective_date": null,
+   "capture_date": "2023-01-27 (tile m_3008142_se_17_030_20230127)",
+   "retrieval": [
+    {
+     "local_file": "sources/USGS_NAIP_2023-01-27_KHEG_overview_0p6m.jpg",
+     "bytes": 3788266,
+     "sha256": "f5a3b66f2dc666a6b458753e6ecd1b1573c2ee831a624f313a4de1588b612c19",
+     "retrieval_date": "2026-12-08T23:36:59-0500"
+    },
+    {
+     "local_file": "sources/USGS_NAIP_2023-01-27_KHEG_rwy07_end_0p3m.png",
+     "bytes": 1151532,
+     "sha256": "d3a8efe95a8aa35f1aff3560ab35a4493c4ceb493dc2e4d52d8418d1f5e2f28c",
+     "retrieval_date": "2026-12-08T23:39:53-0500"
+    },
+    {
+     "local_file": "sources/USGS_NAIP_2023-01-27_KHEG_twyB_junction_0p3m.png",
+     "bytes": 781968,
+     "sha256": "cdf23df46b48838744039985f2202e71f2db5e56d9f4524e384375ba278c769c",
+     "retrieval_date": "2026-12-08T23:40:03-0500"
+    },
+    {
+     "local_file": "sources/USGS_NAIP_2023-01-27_KHEG_west_ramp_0p3m.png",
+     "bytes": 1127798,
+     "sha256": "56c2b5865dc197415ae043f788e31fa5c45bea590a421b98c71227cb3a9f5cd1",
+     "retrieval_date": "2026-12-08T23:40:08-0500"
+    },
+    {
+     "local_file": "sources/USGS_NAIP_2023-01-27_KHEG_rwy25_end_0p3m.png",
+     "bytes": 878239,
+     "sha256": "46c605bb5e53bbdd1e01083d51a17f8635e42059bb727cb9f96fdbb4698032d8",
+     "retrieval_date": "2026-12-08T23:40:17-0500"
+    },
+    {
+     "local_file": "sources/_naip_service.json",
+     "bytes": 8580,
+     "sha256": "b366ed805aa7d4fadee33def15c3e952a763134c4c9c2d07f4ad1bfabd033172",
+     "retrieval_date": "2026-12-08T23:35:30-0500"
+    },
+    {
+     "local_file": "sources/_naip_query.json",
+     "bytes": 6086,
+     "sha256": "24860b903f54ab0b3e1f9ebbb62d86c32862a4d6973e15c4a3c6086265f50dcc",
+     "retrieval_date": "2026-12-08T23:35:43-0500"
+    }
+   ],
+   "license_or_terms": "public domain (USDA NAIP); redistribution allowed with credit 'USDA FSA NAIP'",
+   "purpose": "positional alignment check of every pavement element; digitising of holding positions, TWY A west end, closed runways",
+   "elements_verified": [
+    "runway pavement position/width/bearing vs NASR (measured)",
+    "taxiway centreline offsets/widths (measured)",
+    "RWY 07 and TWY B holding position markings (solid/dashed orientation)",
+    "paved pad beside TWY A near RWY 07 end",
+    "West/East ramp pavement",
+    "closed runway pavement (shape)"
+   ],
+   "limitations": [
+    "image date 2023-01-27: later construction is not visible",
+    "0.3-0.6 m pixels; georeference and digitising error about 1-2 m",
+    "sign legends are not readable"
+   ],
+   "included_in_return_zip": true
+  },
+  {
+   "source_id": "OSM_2026-12-09",
+   "publisher": "OpenStreetMap contributors (Overpass API)",
+   "url": "https://overpass-api.de/api/interpreter",
+   "publication_date": "osm_base 2026-12-09T04:34:23Z",
+   "effective_date": null,
+   "capture_date": null,
+   "retrieval": [
+    {
+     "local_file": "sources/OSM_overpass_KHEG_20261208.json",
+     "bytes": 136888,
+     "sha256": "9e1ab1f71407834ad404d1c7b00787471ea9a36c83880f225a383f3f79dfc721",
+     "retrieval_date": "2026-12-08T23:35:16-0500"
+    }
+   ],
+   "license_or_terms": "ODbL 1.0 - attribution '© OpenStreetMap contributors'; derived database (KHEG_GEOMETRY) is offered under ODbL",
+   "purpose": "vector geometry of taxiway centrelines, aprons, run-up pads, buildings, windsock",
+   "elements_verified": [
+    "taxiway/apron/building geometry (each checked against NAIP)",
+    "three areas tagged 'Run-Up Area'"
+   ],
+   "limitations": [
+    "crowd-sourced; no taxiway ref tags",
+    "TWY A west end was ~7.5 m off the imaged pavement and was replaced by digitised geometry"
+   ],
+   "included_in_return_zip": true
+  },
+  {
+   "source_id": "JAA_MP_2007",
+   "publisher": "Jacksonville Aviation Authority (airport operator); prepared by The LPA Group",
+   "url": "https://flyjacksonville.com/PDFs/HegMP/HEG-Chapter%202-Inventory(05-12-08).pdf",
+   "publication_date": "Herlong Airport Master Plan, Chapter 2 Inventory (file dated 2008-05-12; Final Report August 2007); Figure 2-12 'Existing Airfield' source JAA / The LPA Group 2005",
+   "effective_date": null,
+   "capture_date": "2005 (Figure 2-12)",
+   "retrieval": [
+    {
+     "local_file": "sources/JAA/JAA_HEG_MP2008_Ch2_Inventory.pdf",
+     "bytes": 22814179,
+     "sha256": "3b9a0a2763fb39171d6818f0c22000ecc59bf6d31ba8e3a4cd0d2f8936c7463c",
+     "retrieval_date": "2026-12-08T23:38:08-0500"
+    }
+   ],
+   "license_or_terms": "publicly posted by the operator; redistribution terms not stated -> NOT included in the return ZIP (hash and URL only)",
+   "purpose": "operator designations of taxiways and facilities",
+   "elements_verified": [
+    "Taxiway A = parallel taxiway serving 7-25 and the north-side GA facilities (50 ft, 500 ft separation)",
+    "Taxiway B = stub ~500 ft, ~1,800 ft from the RWY 25 threshold, access to the north GA area",
+    "Taxiways C, D, E functions",
+    "Runways 7, 25 and 29 have dedicated run-up areas; Runway 11 has none",
+    "runway holding pads on Taxiways A, B, C (1999)",
+    "East and West aprons",
+    "7-25 and 11-29 do not intersect but are treated operationally as intersecting"
+   ],
+   "limitations": [
+    "2005-2008 era document; designations may have changed since",
+    "figure is not georeferenced"
+   ],
+   "included_in_return_zip": false
+  },
+  {
+   "source_id": "JAA_MP_2012_NARRATIVE",
+   "publisher": "Jacksonville Aviation Authority",
+   "url": "https://www.flyjacksonville.com/PDFs/HegMP/Herlong-master-plan2012/Narrative-HEG-all.htm",
+   "publication_date": "2012 web edition of the master plan narrative",
+   "effective_date": null,
+   "capture_date": null,
+   "retrieval": [
+    {
+     "local_file": "sources/JAA/JAA_HEG_MasterPlan2012_Narrative.htm",
+     "bytes": 11818068,
+     "sha256": "0be418c05f9b868e63ee26fabdf40b17c02876f2f328c78d052d32a123ef07bd",
+     "retrieval_date": "2026-12-08T23:38:01-0500"
+    }
+   ],
+   "license_or_terms": "publicly posted by the operator; redistribution terms not stated -> NOT included in the return ZIP",
+   "purpose": "text search of taxiway / run-up descriptions",
+   "elements_verified": [
+    "same taxiway A-E descriptions as the 2007 chapter"
+   ],
+   "limitations": [
+    "same age limits as JAA_MP_2007"
+   ],
+   "included_in_return_zip": false
+  },
+  {
+   "source_id": "JAA_MP_2007_CH6_ALP",
+   "publisher": "Jacksonville Aviation Authority",
+   "url": "https://www.flyjacksonville.com/PDFs/HegMP/HEG-Chapter%206-Airport%20Layout%20Plan(05-12-08).pdf",
+   "publication_date": "2008-05-12 (file date)",
+   "effective_date": null,
+   "capture_date": null,
+   "retrieval": [
+    {
+     "local_file": "sources/JAA/JAA_HEG_MP2008_Ch6_ALP.pdf",
+     "bytes": 55107,
+     "sha256": "a388fb85f840da8f8aba8cea97cf5df7b78413deab6c3026f753d9a456438530",
+     "retrieval_date": "2026-12-08T23:38:08-0500"
+    }
+   ],
+   "license_or_terms": "publicly posted by the operator; redistribution terms not stated -> NOT included in the return ZIP",
+   "purpose": "context only (planned development)",
+   "elements_verified": [],
+   "limitations": [
+    "shows planned, not existing, facilities; not used for geometry"
+   ],
+   "included_in_return_zip": false
+  },
+  {
+   "source_id": "FAA_REGISTRY_N4946T",
+   "publisher": "FAA Aircraft Registry",
+   "url": "https://registry.faa.gov/AircraftInquiry/Search/NNumberResult?nNumberTxt=4946T",
+   "publication_date": null,
+   "effective_date": "status Valid, expiration 2031-09-30",
+   "capture_date": null,
+   "retrieval": [
+    {
+     "local_file": "sources/FAA_registry/FAA_REGISTRY_N4946T_aircraft_fields.json",
+     "bytes": 624,
+     "sha256": "9bd39b3a176bbc929855b589efe4b3693d280fe6821d4eb5f6a293b028e004f0",
+     "retrieval_date": "2026-12-08T23:40:50-0500"
+    }
+   ],
+   "license_or_terms": "U.S. Government public record (only aircraft fields kept; owner name/address deliberately not recorded)",
+   "purpose": "aircraft type / registration consistency of the V5 scenario",
+   "elements_verified": [
+    "N4946T = PIPER PA-28-140 (Cherokee), serial 28-7225286, Lycoming O-320 series"
+   ],
+   "limitations": [
+    "does not show where the aircraft is based"
+   ],
+   "included_in_return_zip": true
+  }
+ ]
+}

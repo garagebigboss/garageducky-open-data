@@ -1,0 +1,63 @@
+id,layer,geometry,status,sources,sources_note,osm_elements,identifier,identifier_source,derivation_or_change
+RWY_07_25,runway,Polygon,VERIFIED,FAA_NASR_2026-11-26;FAA_CS_SE_2026-10-29;USDA_NAIP_2023-01-27,,,,,
+RWY_07_25_CL,runway_centerline,LineString,VERIFIED,FAA_NASR_2026-11-26,,,,,
+THR_07,threshold,Point,VERIFIED,FAA_NASR_2026-11-26,,,,,runway end = threshold (NASR lists no displaced threshold)
+THR_25,threshold,Point,VERIFIED,FAA_NASR_2026-11-26,,,,,runway end = threshold (NASR lists no displaced threshold)
+RWY_11_29,runway,Polygon,VERIFIED,FAA_NASR_2026-11-26;FAA_CS_SE_2026-10-29;USDA_NAIP_2023-01-27,,,,,
+RWY_11_29_CL,runway_centerline,LineString,VERIFIED,FAA_NASR_2026-11-26,,,,,
+THR_11,threshold,Point,VERIFIED,FAA_NASR_2026-11-26,,,,,runway end = threshold (NASR lists no displaced threshold)
+THR_29,threshold,Point,VERIFIED,FAA_NASR_2026-11-26,,,,,runway end = threshold (NASR lists no displaced threshold)
+TWY_A_CL,taxiway_centerline,LineString,VERIFIED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,,way/232078658,A,"JAA Herlong Master Plan Final Report Aug 2007 (Ch.2, Fig. 2-12)",west end: painted centreline digitised on NAIP 0.3 m (2023-01-27); OSM vertices 0-3 replaced (OSM was up to 7.5 m off the imaged pavement)
+TWY_A,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,"not stored on the feature; taken from TWY_A_CL, whose centreline it buffers",way/232078658,A,,pavement = OSM centreline buffered by NAIP-measured median width; west end: painted centreline digitised on NAIP 0.3 m (2023-01-27); OSM vertices 0-3 replaced (OSM was up to 7.5 m off the imaged pavement)
+TWY_B_CL,taxiway_centerline,LineString,VERIFIED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,,way/232078656,B,"JAA Herlong Master Plan Final Report Aug 2007 (Ch.2, Fig. 2-12)",
+TWY_B,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,"not stored on the feature; taken from TWY_B_CL, whose centreline it buffers",way/232078656,B,,pavement = OSM centreline buffered by NAIP-measured median width
+TWY_C_CL,taxiway_centerline,LineString,VERIFIED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,,way/232078659,C,"JAA Herlong Master Plan Final Report Aug 2007 (Ch.2, Fig. 2-12)",
+TWY_C,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,"not stored on the feature; taken from TWY_C_CL, whose centreline it buffers",way/232078659,C,,pavement = OSM centreline buffered by NAIP-measured median width
+TWY_D_CL,taxiway_centerline,LineString,VERIFIED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,,way/232078660,D,"JAA Herlong Master Plan Final Report Aug 2007 (Ch.2, Fig. 2-12)",
+TWY_D,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,"not stored on the feature; taken from TWY_D_CL, whose centreline it buffers",way/232078660,D,,pavement = OSM centreline buffered by NAIP-measured median width
+TWY_E_CL,taxiway_centerline,LineString,VERIFIED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,,way/1560890462,E,"JAA Herlong Master Plan Final Report Aug 2007 (Ch.2, Fig. 2-12)",
+TWY_E,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007,"not stored on the feature; taken from TWY_E_CL, whose centreline it buffers",way/1560890462,E,,pavement = OSM centreline buffered by NAIP-measured median width
+TWY_CONN_RAMP_B_NORTH_CL,taxiway_centerline,LineString,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,,way/232078656,,,
+TWY_CONN_RAMP_B_NORTH,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,"not stored on the feature; taken from TWY_CONN_RAMP_B_NORTH_CL, whose centreline it buffers",way/232078656,,,pavement = OSM centreline buffered by NAIP-measured median width
+TWY_CONN_SOUTH_OF_RWY_AT_B_CL,taxiway_centerline,LineString,VERIFIED,OSM_2026-12-09;USDA_NAIP_2023-01-27,,way/232078656,,,
+TWY_CONN_SOUTH_OF_RWY_AT_B,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,"not stored on the feature; taken from TWY_CONN_SOUTH_OF_RWY_AT_B_CL, whose centreline it buffers",way/232078656,,,pavement = OSM centreline buffered by NAIP-measured median width
+TWY_CONN_RWY11_CL,taxiway_centerline,LineString,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,,way/232078657,,,
+TWY_CONN_RWY11,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,"not stored on the feature; taken from TWY_CONN_RWY11_CL, whose centreline it buffers",way/232078657,,,pavement = OSM centreline buffered by NAIP-measured median width
+TWY_CONN_WEST_RAMP_CL,taxiway_centerline,LineString,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,,way/1560890468,,,
+TWY_CONN_WEST_RAMP,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,"not stored on the feature; taken from TWY_CONN_WEST_RAMP_CL, whose centreline it buffers",way/1560890468,,,pavement = OSM centreline buffered by NAIP-measured median width
+TWY_CONN_EAST_RAMP_CL,taxiway_centerline,LineString,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,,way/1560890467,,,
+TWY_CONN_EAST_RAMP,taxiway_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27,"not stored on the feature; taken from TWY_CONN_EAST_RAMP_CL, whose centreline it buffers",way/1560890467,,,pavement = OSM centreline buffered by NAIP-measured median width
+TAXILANE_S,unverified_pavement,Polygon,UNKNOWN,OSM_2026-12-09;USDA_NAIP_2023-01-27,,way/1560890470,,,OSM stub at the apex of the closed runways; NAIP 2023 shows degraded pavement and no paved link to Taxiways C/D/E; not drawn
+TWY_A_RWY07_FLARE,taxiway_pavement,Polygon,VERIFIED,USDA_NAIP_2023-01-27 (0.3 m),,,A,,"connector flare onto Runway 07, outline digitised on NAIP 0.3 m (about +/-1 m)"
+APRON_WEST_RAMP,apron,Polygon,VERIFIED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007;FAA_CS_SE_2026-10-29 (sketch),,way/575051987,West Ramp,JAA_MP_2007,
+APRON_EAST_RAMP,apron,Polygon,VERIFIED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007;FAA_CS_SE_2026-10-29 (sketch),,way/575051986,East Ramp,JAA_MP_2007,
+RUNUP_RWY07,runup_pad,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007 (text),,way/1560890465,,,OSM outline; the 2.73 m gap between the OSM outline and the taxiway pavement was closed (142.5 m2 added) because NAIP shows continuous pavement
+RUNUP_RWY25,runup_pad,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007 (text),,way/1560890464,,,OSM outline; the 1.05 m gap between the OSM outline and the taxiway pavement was closed (55.5 m2 added) because NAIP shows continuous pavement
+RUNUP_RWY29,runup_pad,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;USDA_NAIP_2023-01-27;JAA_MP_2007 (text),,way/1560890463,,,OSM outline; the 4.55 m gap between the OSM outline and the taxiway pavement was closed (186.8 m2 added) because NAIP shows continuous pavement
+BLDG_558915969,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/558915969,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_575051982,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/575051982,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_575051983,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/575051983,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_575051984,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/575051984,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_575051985,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/575051985,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_708091875,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/708091875,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_708091876,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/708091876,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_708091877,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/708091877,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_708091878,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/708091878,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_708091879,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/708091879,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_708091893,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/708091893,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_708091894,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/708091894,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_708091897,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/708091897,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_749227024,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/749227024,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_785018729,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/785018729,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_785018730,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/785018730,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_785018731,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/785018731,,,footprint from OSM; shape visible in NAIP 2023
+BLDG_1560890466,building,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/1560890466,,,footprint from OSM; shape visible in NAIP 2023
+AERODROME_BOUNDARY_OSM,aerodrome,Polygon,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09,,way/50414876,,,OSM aerodrome outline; not the surveyed property line
+HOLD_RWY07_TWY_A_END,holding_position,LineString,VERIFIED,"USDA_NAIP_2023-01-27 (0.3 m);JAA_MP_2007 (holding pads on Taxiways A, B, C)",,,,,marking position as imaged 2023-01-27; sign legend not readable in imagery
+HOLD_RWY0725_TWY_B,holding_position,LineString,VERIFIED,"USDA_NAIP_2023-01-27 (0.3 m);JAA_MP_2007 (holding pads on Taxiways A, B, C)",,,,,marking position as imaged 2023-01-27; sign legend not readable in imagery
+CLOSED_RWY_SW,closed_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,USDA_NAIP_2023-01-27 (digitised);FAA_CS_SE_2026-10-29 sketch (X marks);JAA_MP_2007 Fig. 2-12 'CLOSED RUNWAY',,,,,outline digitised by eye on 0.6 m imagery (about +/-5 m); closed status per FAA sketch
+CLOSED_RWY_SE,closed_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,USDA_NAIP_2023-01-27 (digitised);FAA_CS_SE_2026-10-29 sketch (X marks);JAA_MP_2007 Fig. 2-12 'CLOSED RUNWAY',,,,,outline digitised by eye on 0.6 m imagery (about +/-5 m); closed status per FAA sketch
+CLOSED_TWY_S,closed_pavement,Polygon,HIGH_CONFIDENCE_INFERRED,USDA_NAIP_2023-01-27 (digitised);FAA_CS_SE_2026-10-29 sketch (X marks);JAA_MP_2007 Fig. 2-12 'CLOSED RUNWAY',,,,,outline digitised by eye on 0.6 m imagery (about +/-5 m); closed status per FAA sketch
+WINDCONE,facility_point,Point,HIGH_CONFIDENCE_INFERRED,OSM_2026-12-09;JAA_MP_2007 Fig. 2-12 (WINDCONE),,node/14020879904,,,
+LABEL_ULTRALIGHT_AREA,label,Point,HIGH_CONFIDENCE_INFERRED,FAA_CS_SE_2026-10-29 sketch,,,,,label placement only; the FAA sketch shows no boundary
+ARP,reference_point,Point,VERIFIED,FAA_NASR_2026-11-26,,,,,

@@ -1,0 +1,16 @@
+Map data © OpenStreetMap contributors · ODbL 1.0
+https://www.openstreetmap.org/copyright
+
+This database contains information from OpenStreetMap (https://www.openstreetmap.org), which is made available here
+under the Open Database License (ODbL) v1.0 (https://opendatacommons.org/licenses/odbl/1-0/; full text in odbl-10.txt).
+
+Other sources:
+- U.S. Federal Aviation Administration: NASR 28-day subscription 2026-11-26, Chart Supplement Southeast 2026-10-29,
+  d-TPP 2612 (U.S. Government works, public domain)
+- USDA Farm Service Agency, National Agriculture Imagery Program (NAIP) 2023-01-27, served by USGS The National Map
+  (credit: USDA FSA NAIP; service credit "USGS, USDA, The National Map: Orthoimagery")
+- Taxiway and ramp designations and a few figures: Jacksonville Aviation Authority, Herlong Airport Master Plan (2007),
+  cited as a source of facts only
+
+Suggested credit when using this data or maps made from it:
+  "KHEG layout data: © OpenStreetMap contributors (ODbL 1.0, https://www.openstreetmap.org/copyright); FAA; USDA FSA NAIP"
